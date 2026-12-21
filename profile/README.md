@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/oddbyte-character.jpeg" width="240" alt="Oddbyte character" />
+<img src="../assets/01-95B87D67-E03A-407C-895F-C35CC059C7A9.jpeg" width="240" alt="Oddbyte character" />
 
 # Oddbyte
 
